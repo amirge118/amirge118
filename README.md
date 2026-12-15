@@ -64,13 +64,13 @@ Redis-backed rate limiting built to payment-API standards: atomic Lua sliding-wi
 
 Thirteen AI agents analyze a stock watchlist and combine into one weighted call. Financial logic is deterministic, the LLM judges typed results, and every run is idempotent and audited. FastAPI, PostgreSQL and Next.js.
 
-#### 👥 [dev-team-starter](https://github.com/amirge118/dev-team-starter)
-
-A configurable AI software team for Claude Code: nine specialist agents, approval gates, safety hooks and routing evals.
-
 #### 🤖 [JobOps](https://github.com/amirge118/jobops-public)
 
 Job discovery and matching built with Node.js and SQLite. It collects and deduplicates postings from company career sites and messaging groups, scores them against a profile with an LLM, and shows them in a private dashboard.
+
+#### 👥 [dev-team-starter](https://github.com/amirge118/dev-team-starter)
+
+A configurable AI software team for Claude Code: nine specialist agents, approval gates, safety hooks and routing evals.
 
 #### 🧪 [KafkaOS](https://github.com/amirge118/kafkaos)
 
