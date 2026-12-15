@@ -1,5 +1,3 @@
-<img src="https://www.techrevolve.com/wp-content/uploads/2020/03/Game-Development.png" width="1100" height="250">
-
 # Hi there, I'm Amir Gefen 👋
 
 ### Senior Backend Engineer | Distributed Systems | Cloud-Native AWS | AI Agents
@@ -58,13 +56,21 @@ Beyond code, I believe in continuous growth and balance. I enjoy exploring how A
 
 ### 🚀 A Few Things I've Built
 
-#### 🤖 [JobOps](https://github.com/amirge118/jobops)
+#### 🚦 [RateGuard](https://github.com/amirge118/rateguard)
 
-An AI-powered job discovery and matching platform built with Node.js and SQLite. It collects and deduplicates opportunities from WhatsApp groups and company career sites, performs LLM-powered matching, and provides a private management dashboard.
+Redis-backed rate limiting built to payment-API standards: atomic Lua sliding-window and GCRA limiters, idempotency keys, a circuit breaker and Prometheus/Grafana metrics. 55 tests run against a real Redis, and nine ADRs record the decisions.
 
-#### 📈 [Stocky](https://github.com/amirge118/stocky)
+#### 📈 [agentsForStocks](https://github.com/amirge118/agentsForStocks)
 
-A portfolio tracking application built with Python and PostgreSQL, including relational data modeling and automated market-data ingestion pipelines.
+Thirteen AI agents analyze a stock watchlist and combine into one weighted call. Financial logic is deterministic, the LLM judges typed results, and every run is idempotent and audited. FastAPI, PostgreSQL and Next.js.
+
+#### 👥 [dev-team-starter](https://github.com/amirge118/dev-team-starter)
+
+A configurable AI software team for Claude Code: nine specialist agents, approval gates, safety hooks and routing evals.
+
+#### 🤖 JobOps
+
+Job discovery and matching built with Node.js and SQLite. It collects and deduplicates postings from company career sites and messaging groups, scores them against a profile with an LLM, and shows them in a private dashboard.
 
 #### 🧪 [KafkaOS](https://github.com/amirge118/kafkaos)
 
