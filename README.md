@@ -68,7 +68,7 @@ Thirteen AI agents analyze a stock watchlist and combine into one weighted call.
 
 A configurable AI software team for Claude Code: nine specialist agents, approval gates, safety hooks and routing evals.
 
-#### 🤖 JobOps
+#### 🤖 [JobOps](https://github.com/amirge118/jobops-public)
 
 Job discovery and matching built with Node.js and SQLite. It collects and deduplicates postings from company career sites and messaging groups, scores them against a profile with an LLM, and shows them in a private dashboard.
 
